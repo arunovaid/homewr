@@ -1,0 +1,421 @@
+@import "./styles/global.css";
+
+.chef {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  padding: 60px 72px;
+}
+
+.head-2 {
+  font-weight: 400;
+  font-size: 48px;
+  text-transform: capitalize;
+  color: var(--neutral-2);
+}
+
+.green-text {
+  color: var(--green);
+}
+
+.chef__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chef__content > img {
+  width: 501px;
+  height: 446px;
+}
+
+.chef__content-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 45%;
+  /* justify-content: center; */
+}
+
+.text-headline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.btn {
+  background: none;
+  border: none;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  color: var(--light-green);
+}
+
+.mobile-btn {
+  display: none;
+}
+
+.description {
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--neutral-3);
+}
+
+/*  */
+
+.order-btn {
+  border: none;
+  background: var(--green);
+  padding: 10px 20px;
+  color: var(--neutral-8);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 100%;
+  border-radius: 8px;
+}
+
+.order-btn:hover {
+  background: var(--light-green);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 36px 72px;
+}
+
+header > nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.active-link {
+  color: var(--green);
+}
+
+header a {
+  color: var(--neutral-4);
+  font-weight: 500;
+  line-height: 100%;
+  font-family: "Poppins";
+}
+
+#burger-menu {
+  width: 24px;
+  height: 24px;
+  padding: 8px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+
+.burger-menu__line {
+  width: 100%;
+  height: 3px;
+  background: var(--neutral-4);
+}
+
+/*  */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 61px 20% 78px 72px;
+  border-top: 1px solid var(--neutral-6);
+  gap: 104px;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 336px;
+  gap: 12px;
+}
+
+#footer-logo {
+  width: 140px;
+}
+
+#footer-text {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Poppins";
+  line-height: 1.5;
+  color: var(--neutral-4);
+}
+
+.footer-right {
+  display: flex;
+  justify-content: space-between;
+  gap: 138px;
+}
+
+.footer-subtitle {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.footer-items {
+  list-style: none;
+  color: var(--neutral-4);
+  font-family: "Poppins";
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 24px;
+  white-space: nowrap;
+}
+
+.footer-arrow {
+  display: none;
+}
+
+.footer-block-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 1350px) {
+  footer {
+    padding-right: 15%;
+  }
+}
+
+@media (max-width: 1250px) {
+  footer {
+    padding-right: 10%;
+  }
+
+  .footer-right {
+    gap: 100px;
+  }
+}
+
+@media (max-width: 1024px) {
+  footer {
+    padding: 60px 48px;
+    gap: 73px;
+  }
+  .footer-right {
+    gap: 71px;
+  }
+}
+
+@media (max-width: 850px) {
+  .footer-right {
+    gap: 50px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-right {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .footer-list {
+    display: none;
+  }
+  .footer-arrow {
+    display: block;
+  }
+  .footer-subtitle {
+    font-size: 14px;
+  }
+
+  .footer-left {
+    width: 100%;
+  }
+}
+
+@media (max-width: 375px) {
+  footer {
+    padding: 40px 24px;
+  }
+}
+
+/*  */
+
+@media (max-width: 1100px) {
+  .chef__content > img {
+    width: 352px;
+    height: 313px;
+  }
+
+  .text-headline {
+    font-size: 18px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 845px) {
+  .chef {
+    padding: 60px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .chef__content {
+    flex-direction: column;
+    gap: 60px;
+  }
+
+  .chef__content > img {
+    align-self: flex-start;
+  }
+
+  .chef__content-right {
+    width: 100%;
+  }
+
+  #logo {
+    width: 100px;
+  }
+
+  header {
+    padding: 16px 32px;
+  }
+
+  .order-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+  .footer-right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  header > nav {
+    display: none;
+  }
+
+  #burger-menu {
+    display: flex;
+  }
+}
+
+@media (max-width: 570px) {
+  .head-2 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 500px) {
+  .text-headline {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .head-2 {
+    font-size: 32px;
+  }
+
+  #logo {
+    width: 59px;
+  }
+
+  header {
+    padding: 27px 24px;
+  }
+}
+
+/* mobile */
+@media (max-width: 380px) {
+  .chef {
+    padding: 40px 24px;
+    gap: 32px;
+  }
+
+  .desktop-btn,
+  .chef__content > img {
+    display: none;
+  }
+
+  .mobile-btn {
+    display: block;
+    align-self: flex-start;
+    margin-top: 24px;
+  }
+
+  .text-headline {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 365px) {
+  .head-2 {
+    font-size: 26px;
+    align-self: flex-start;
+  }
+}
+/* ---------------------- */
+/* как отловить ориентацию экрана */
+/* @media (orientation: portrait) {
+  .chef {
+    background: red;
+  }
+}
+
+@media (orientation: landscape) {
+  .chef {
+    background: blue;
+  }
+} */
+
+/* --------------------------- */
+/* отлавливание темы */
+/* @media (prefers-color-scheme: dark) {
+  .chef {
+    background: red;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .chef {
+    background: blue;
+  }
+} */
+
+/* ------------------------ */
+/* комбинация с помощью "and" */
+/* @media (max-width: 500px) and (orientation: landscape) and (prefers-color-scheme: dark) {
+  .chef {
+    background-color: red;
+  }
+} */
+
+/* ----------------------------- */
+/* указывать интервал */
+/* @media (min-width: 500px) and (max-width: 800px) {
+  .chef {
+    background-color: gray;
+  }
+} */
